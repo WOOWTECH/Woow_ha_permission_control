@@ -106,7 +106,7 @@ jobs:
     # `connection.send_message` (panel_gate.py, `_gated`) raises
     # "'ActiveConnection' object attribute 'send_message' is read-only". The
     # pinned job above, which is what the boxes run, still passes. Tracked in
-    # the Panel Gate redesign issue (component-updates/393, Q618); drop this
+    # the Panel Gate redesign issue (woow-addon-pipeline component-updates/397, Q618); drop this
     # line once that lands, so a dev break turns the run red again.
     continue-on-error: true
     runs-on: ubuntu-latest
