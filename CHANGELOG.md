@@ -1,5 +1,20 @@
 # Changelog
 
+## v2.0.16 — 2026-12-29
+
+Metadata only; no change in behaviour.
+
+### Changed
+
+- **manifest.json passes hassfest.** `http` joins `dependencies`, because
+  `__init__.py` registers static paths through `hass.http` (`frontend`, already
+  a dependency, loads it anyway, so the load order is the same). The
+  `homeassistant` key goes: hassfest rejects it in a custom integration's
+  manifest, and `hacs.json` already carries the minimum version. Keys are
+  ordered domain, name, then alphabetical, as hassfest checks.
+- `PANEL_VERSION` follows the manifest to 2.0.16, so the panels' cache-busting
+  query string changes with it.
+
 ## v2.0.15 — 2026-08-31
 
 Issue #13, the half of it that #16 and #19 left behind. The panel list has
