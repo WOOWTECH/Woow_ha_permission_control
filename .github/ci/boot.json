@@ -1,0 +1,7 @@
+{
+  "domain": "ha_permission_manager",
+  "mode": "flow",
+  "answers": {
+    "user": {}
+  }
+}
